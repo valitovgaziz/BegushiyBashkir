@@ -1,0 +1,77 @@
+html {
+  margin: 0;
+  padding: 0;
+  font-family: var(--text2);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --logo: 'LobsetRegular', sans-serif;
+  --h1Fugaz: 'H1HomeMainFriaze', sans-serif;
+  --h1VictorMono: 'H1VM', monospace;
+  --header1: 'Audiowide', cursive;
+  --header2: 'fastrun', sans-serif;
+  --header3: 'fastrun-out', sans-serif;
+  --text1: 'Poppins', sans-serif;
+  --text2: 'Monttserrat', sans-serif;
+  --button1: 'NunitoSans', sans-serif;
+  --message1: 'Rubik', sans-serif;
+}
+
+@font-face {
+  font-family: 'FastRunOutLine';
+  src: url('@/src/assets/fonts/fastrun-outline.otf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'LobsetRegular';
+  src: url('@/src/assets/fonts/Lobster-Regular.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'H1HomeMainFriaze';
+  src: url('@/src/assets/fonts/FugazOne-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'H1VM';
+  src: url('@/src/assets/fonts/VictorMono-VariableFont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Monttserrat';
+  src: url('@/src/assets/fonts/Montserrat-VariableFont_wght.ttf');
+}
+
+@font-face {
+  font-family: 'Audiowide';
+  src: url('@/src/assets/fonts/Audiowide-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'fastrun';
+  src: url('@/src/assets/fonts/fastrun-regular.otf');
+}
+
+@font-face {
+  font-family: 'NunitoSans';
+  src: url('@/src/assets/fonts/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('@/src/assets/fonts/Poppins-VariableFont_wght.otf');
+}
+
+@font-face {
+  font-family: 'Rubik';
+  src: url('@/src/assets/fonts/Rubik-VariableFont_wght.ttf');
+}

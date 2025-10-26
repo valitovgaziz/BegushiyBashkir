@@ -30,3 +30,41 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+
+/spa/node_modules
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+node_modules
+.DS_Store
+coverage
+*.local
+/cypress/videos/
+/cypress/screenshots/
+.vscode/*
+.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.tsbuildinfo
+*.node_modules 
+/node_modules
+/.pnp
+.pnp.js
+/coverage
+/build
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+dist
+dist-ssr
+!.vscode/extensions.json
